@@ -1,0 +1,21 @@
+{
+  "id": "builtin.agent-skills",
+  "name": "技能",
+  "version": "3.0.1",
+  "category": "builtin",
+  "locked": false,
+  "defaultEnabled": true,
+  "routes": [
+    "/vantaloom.plugins.agent_skills.v1.AgentSkillsService/"
+  ],
+  "provides": [
+    "agent.skills",
+    "agent.turn-context.skills"
+  ],
+  "inject": [
+    "session.files"
+  ],
+  "optionalInject": [
+    "acp-host"
+  ]
+}
